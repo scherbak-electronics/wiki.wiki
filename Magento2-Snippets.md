@@ -1,4 +1,3 @@
-# Magento 2 snippets 
 Try the following snippets to run in yor XDebug evaluation console on-the-fly,
 while execution stopped at the breakpoint, press ALT+F8 to open evaluation console and paste
 one-line snippet here.
