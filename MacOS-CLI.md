@@ -1,5 +1,4 @@
-# macOS CLI
-useful CLI commands every developer must have
+Useful CLI commands every developer must have
 
 <br>
 
