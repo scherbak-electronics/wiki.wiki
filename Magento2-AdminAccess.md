@@ -1,4 +1,4 @@
-# Open M2 admin login
+This article is under construction right now. Here is how to open Magento 2 admin panel for unrestricted access on local environment during development. 
 ```php
 // We need file:
 // vendor/magento/module-user/Model/User.php
